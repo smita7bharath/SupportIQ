@@ -15,7 +15,10 @@ SupportIQ pipeline at a glance:
 
 ## Product Screenshot
 
-![SupportIQ Landing Page](docs/images/landing-page.png)
+Landing and results views:
+
+![SupportIQ Landing - Query Configuration](docs/images/landing-query.png)
+![SupportIQ Landing - Results Panel](docs/images/landing-results.png)
 
 ## Quickstart
 
