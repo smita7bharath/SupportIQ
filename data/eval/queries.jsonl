@@ -1,0 +1,20 @@
+{"query":"How can an admin reset MFA for a user?","expected_doc_ids":["doc_000"]}
+{"query":"What happens after MFA is reset?","expected_doc_ids":["doc_000"]}
+{"query":"What is the default idle timeout for SSO sessions?","expected_doc_ids":["doc_001"]}
+{"query":"Can admins change absolute SSO timeout?","expected_doc_ids":["doc_001"]}
+{"query":"What API rate limit is applied per key?","expected_doc_ids":["doc_002"]}
+{"query":"How should clients handle HTTP 429 responses?","expected_doc_ids":["doc_002"]}
+{"query":"How long does a standard data export take?","expected_doc_ids":["doc_003"]}
+{"query":"Which formats are available for exports?","expected_doc_ids":["doc_003"]}
+{"query":"What is the P1 first response SLA?","expected_doc_ids":["doc_004"]}
+{"query":"When does SLA timing pause?","expected_doc_ids":["doc_004"]}
+{"query":"Where can org owners update billing contacts?","expected_doc_ids":["doc_005"]}
+{"query":"Do we need backup billing contacts?","expected_doc_ids":["doc_005"]}
+{"query":"How long are audit logs retained on standard plans?","expected_doc_ids":["doc_006"]}
+{"query":"Can end users delete audit logs?","expected_doc_ids":["doc_006"]}
+{"query":"How many failed logins trigger account lock?","expected_doc_ids":["doc_007"]}
+{"query":"Can users unlock accounts themselves?","expected_doc_ids":["doc_007"]}
+{"query":"What are the minimum password complexity requirements?","expected_doc_ids":["doc_008"]}
+{"query":"How often should API keys be rotated?","expected_doc_ids":["doc_009"]}
+{"query":"How many webhook retries are attempted?","expected_doc_ids":["doc_010"]}
+{"query":"Where are incident updates published?","expected_doc_ids":["doc_011"]}

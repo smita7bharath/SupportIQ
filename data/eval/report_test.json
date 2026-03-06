@@ -1,0 +1,7 @@
+{
+  "num_queries": 20,
+  "top_k": 5,
+  "recall_at_k": 1.0,
+  "mrr": 0.975,
+  "faithfulness": null
+}
