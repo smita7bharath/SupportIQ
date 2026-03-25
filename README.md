@@ -119,7 +119,7 @@ This runs linting, formatting checks, secret scanning, tests, index build, evalu
 - Run `python scripts/verify.py`.
 - Confirm sample KB and evaluation fixtures are present in `data/sample_kb/` and `data/eval/queries.jsonl`.
 
-## Demo Story (For Recruiters)
+## Demo Story 
 
 - **Problem:** Support teams lose time searching scattered internal docs.
 - **Approach:** RAG assistant with hybrid retrieval, safety checks, and grounded citations.
